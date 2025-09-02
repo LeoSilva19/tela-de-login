@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Tela de Login</title>
+</head>
+<body>
+
+    <main class="container">
+        <form>
+            <h1>Tela de Login</h1>
+            <div class="inputs">
+                <label for="nome">Nome:</label>
+                <input type="text" name="nome" id="nome" placeholder="Digite seu nome">
+                <img src="img/user.png" alt="">
+            </div>
+
+            <div class="inputs">
+                <label for="idade">Idade:</label>
+                <input type="number" name="idade" id="idade" placeholder="Digite sua idade">
+                <img src="img/age.png" alt="">
+            </div>
+
+            <div class="inputs">
+                <label for="email">E-mail:</label>
+                <input type="email" name="email" id="email" placeholder="Digite seu E-mail">
+                <img src="img/email.png" alt="">
+            </div>
+
+            <div class="inputs">
+                <label for="senha">Senha:</label>
+                <input type="password" name="senha" id="senha" placeholder="Digite sua senha">
+                <img src="img/padlock.png" alt="">
+            </div>
+
+            <div class="lembrar">
+                <label for="lembre">
+                    <input type="checkbox" id="lembre">
+                    Lembrar Senha
+                </label>
+                <a href="#" onclick="esqueciSenha()">Esqueci a Senha</a>
+            </div>
+
+            <button type="submit" class="botao" onclick="enviar()">Enviar</button>
+
+            <div class="cadastro">
+                <p>Não tem conta? <a href="#" onclick="cadastro()">Cadastre-se</a></p>
+            </div>
+        </form>
+    </main>
+    
+<script src="script.js"></script>
+</body>
+</html>
